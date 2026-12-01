@@ -24,9 +24,9 @@ RewriteRule ^gift-card/?$ /gift-cards/ [L,R=301]
 RewriteRule ^buy-a-gift-card/?$ /gift-cards/ [L,R=301]
 </IfModule>
 
-# Test subdomain stays out of Google
+# Test copy (nuevo subdomain or /nuevo/ folder) stays out of Google
 <IfModule mod_headers.c>
-<If "%{HTTP_HOST} =~ /^nuevo\./">
+<If "%{HTTP_HOST} =~ /^nuevo\./ || %{REQUEST_URI} =~ m#^/nuevo/#">
 Header set X-Robots-Tag "noindex, nofollow"
 </If>
 </IfModule>
