@@ -6,6 +6,9 @@ Options -Indexes
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
+# Let SSL certificate checks (AutoSSL) through untouched
+RewriteRule ^\.well-known/ - [L]
+
 # Always use HTTPS
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
