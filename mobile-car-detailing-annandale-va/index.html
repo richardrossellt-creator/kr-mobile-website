@@ -2,6 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q2QLKQXFWH"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-Q2QLKQXFWH');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
+if(/^\/book/.test(h))gtag('event','book_click',{link_url:h,page_path:location.pathname});
+else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathname});});
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mobile Car Detailing in Annandale, VA | KR Mobile Car Detailing</title>
 <meta name="description" content="Mobile car detailing in Annandale, VA. Interior, exterior and full details at your home, apartment or office. We bring water and power. Rated 4.9 on Google. Book online.">
