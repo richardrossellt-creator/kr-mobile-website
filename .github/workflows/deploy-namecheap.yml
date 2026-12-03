@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SERVER_DIR: nuevo/
+  SERVER_DIR: ./
 
 jobs:
   deploy:
