@@ -28,6 +28,8 @@ RewriteRule ^appointment-exterior/?$ /book-exterior-detail/ [L,R=301]
 RewriteRule ^appointment-interior-exterior/?$ /book-full-detail/ [L,R=301]
 RewriteRule ^gift-card/?$ /gift-cards/ [L,R=301]
 RewriteRule ^buy-a-gift-card/?$ /gift-cards/ [L,R=301]
+# Old WordPress sitemaps -> new sitemap
+RewriteRule ^(sitemap_index|wp-sitemap|page-sitemap|post-sitemap)\.xml$ /sitemap.xml [L,R=301]
 </IfModule>
 
 # Test copy (nuevo subdomain or /nuevo/ folder) stays out of Google
