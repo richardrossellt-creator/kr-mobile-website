@@ -35,7 +35,11 @@ else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathna
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
-<script>gtag('event','booking_confirmed');</script>
+<script>
+// If someone opens the home-screen app and it starts on this page, send them to the home page and don't count a booking
+if((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true){location.replace('/?source=app');}
+else{gtag('event','booking_confirmed');}
+</script>
 </head>
 <body>
 <header class="top">
@@ -84,6 +88,72 @@ else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathna
     </div>
   </div>
 </section>
+
+<section class="band" id="app" style="padding-top:0">
+  <div class="wrap">
+    <article class="pkg featured" style="max-width:760px">
+      <span class="tag">Tip</span>
+      <div style="display:flex;gap:16px;align-items:center">
+        <img src="/assets/icon-192.png" alt="" width="64" height="64" style="border-radius:14px;flex:none">
+        <div>
+          <h2 style="margin:0">Book faster next time</h2>
+          <p style="margin:6px 0 0">Add KR Mobile to your home screen. It works like an app: one tap to see prices and book your next detail.</p>
+        </div>
+      </div>
+
+      <div data-os="ios" hidden>
+        <ol class="checks">
+          <li>Open this page in <b>Safari</b>.</li>
+          <li>Tap the <b>Share</b> button (the square with an arrow). On newer iPhones, tap the <b>three dots</b> first, then <b>Share</b>.</li>
+          <li>Choose <b>Add to Home Screen</b>, then tap <b>Add</b>.</li>
+        </ol>
+      </div>
+
+      <div data-os="android" hidden>
+        <button type="button" class="btn btn-primary" data-install hidden>Add KR Mobile to my home screen</button>
+        <ol class="checks" data-android-steps>
+          <li>Open this page in <b>Chrome</b>.</li>
+          <li>Tap the <b>⋮</b> menu in the top right corner.</li>
+          <li>Choose <b>Install app</b> or <b>Add to Home screen</b>.</li>
+        </ol>
+      </div>
+
+      <div data-os="desktop" hidden>
+        <p class="note" style="margin:0">On your phone, open <b>krmobilecardetailing.com</b> and add it to your home screen: on iPhone, Share → Add to Home Screen; on Android, ⋮ menu → Install app.</p>
+      </div>
+
+      <p class="note" data-installed hidden style="margin:0">✓ KR Mobile is on your home screen. See you next time!</p>
+    </article>
+  </div>
+</section>
+<script>
+(function(){
+  var app=document.getElementById('app'); if(!app) return;
+  var ua=navigator.userAgent||'';
+  var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+  if(standalone) return;
+  var ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  var android=/Android/.test(ua);
+  var os=ios?'ios':(android?'android':'desktop');
+  var box=app.querySelector('[data-os="'+os+'"]'); if(box) box.hidden=false;
+  function track(name){ if(window.gtag) gtag('event',name,{device:os}); }
+  track('app_tip_shown');
+  var deferred=null, btn=app.querySelector('[data-install]');
+  window.addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault(); deferred=e;
+    if(os==='android'&&btn){ btn.hidden=false; var s=app.querySelector('[data-android-steps]'); if(s) s.hidden=true; }
+  });
+  if(btn) btn.addEventListener('click',function(){
+    if(!deferred) return; track('app_install_click'); deferred.prompt();
+    deferred.userChoice.then(function(){ deferred=null; btn.hidden=true; });
+  });
+  window.addEventListener('appinstalled',function(){
+    track('app_installed');
+    app.querySelectorAll('[data-os]').forEach(function(el){el.hidden=true;});
+    app.querySelector('[data-installed]').hidden=false;
+  });
+})();
+</script>
 
 <footer>
   <div class="wrap">
