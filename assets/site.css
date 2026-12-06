@@ -296,3 +296,4 @@ footer .footer-legal a { color: var(--hero-muted); }
 .brand b, .top .btn { white-space: nowrap; }
 @media (max-width: 1020px) { .top .wrap { gap: 10px; } .top-actions { gap: 8px; } }
 @media (max-width: 400px) { .brand { gap: 8px; } .brand img { width: 40px; height: 40px; } }
+@media (max-width: 600px) { .price-table.compact th, .price-table.compact td { padding: 12px 8px; font-size: .88rem; } .price-table.compact thead th { font-size: .62rem; letter-spacing: .04em; } .price-table.compact tbody th { font-size: .85rem; } }
