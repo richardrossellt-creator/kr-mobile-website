@@ -12,3 +12,8 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
   window.addEventListener('resize',function(){ if(window.innerWidth>1020) set(false); });
 })();
+(function(){
+  var bar=document.querySelector('.holiday-bar'); if(!bar) return;
+  var until=bar.getAttribute('data-until');
+  if(until && new Date() >= new Date(until+'T00:00:00')) bar.remove();
+})();

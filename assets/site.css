@@ -297,3 +297,8 @@ footer .footer-legal a { color: var(--hero-muted); }
 @media (max-width: 1020px) { .top .wrap { gap: 10px; } .top-actions { gap: 8px; } }
 @media (max-width: 400px) { .brand { gap: 8px; } .brand img { width: 40px; height: 40px; } }
 @media (max-width: 600px) { .price-table.compact th, .price-table.compact td { padding: 12px 8px; font-size: .88rem; } .price-table.compact thead th { font-size: .62rem; letter-spacing: .04em; } .price-table.compact tbody th { font-size: .85rem; } }
+
+/* Seasonal top bar */
+.holiday-bar { background: var(--accent); color: var(--on-accent); text-align: center; font-size: .86rem; line-height: 1.35; }
+.holiday-bar a { display: block; padding: 9px 16px; color: inherit; text-decoration: none; }
+.holiday-bar a span { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; margin-left: 6px; white-space: nowrap; }
