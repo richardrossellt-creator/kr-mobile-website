@@ -315,3 +315,8 @@ footer .footer-legal a { color: var(--hero-muted); }
 .gallery figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(11,13,15,.75); color: #fff; font: 500 .72rem/1 var(--f-mono); letter-spacing: .04em; padding: 6px 8px; border-radius: 6px; }
 @media (max-width: 760px) { .gallery { grid-template-columns: 1fr 1fr; gap: 8px; } }
 @media (max-width: 760px) { .gallery figcaption { font-size: .62rem; padding: 5px 6px; left: 6px; bottom: 6px; } }
+.gift-photo { width: 100%; height: auto; display: block; border-radius: 14px; background: #fff; }
+.gift .gift-photo { margin-bottom: 18px; }
+.gift-hero .wrap { grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(20px, 4vw, 48px); }
+.gift-hero .wrap > div { display: grid; gap: 14px; }
+@media (max-width: 760px) { .gift-hero .wrap { grid-template-columns: 1fr; } }
