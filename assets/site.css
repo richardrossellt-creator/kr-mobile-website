@@ -320,3 +320,12 @@ footer .footer-legal a { color: var(--hero-muted); }
 .gift-hero .wrap { grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(20px, 4vw, 48px); }
 .gift-hero .wrap > div { display: grid; gap: 14px; }
 @media (max-width: 760px) { .gift-hero .wrap { grid-template-columns: 1fr; } }
+
+/* How it works */
+.steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.steps li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 8px; align-content: start; }
+.steps li b { width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font: 800 1rem/1 var(--f-display); }
+.steps p, .promise p { color: var(--muted); font-size: .95rem; }
+.promise { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+.promise > div { border-left: 3px solid var(--accent); padding: 6px 0 6px 16px; display: grid; gap: 6px; }
+@media (max-width: 760px) { .steps, .promise { grid-template-columns: 1fr; } }
