@@ -329,3 +329,9 @@ footer .footer-legal a { color: var(--hero-muted); }
 .promise { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
 .promise > div { border-left: 3px solid var(--accent); padding: 6px 0 6px 16px; display: grid; gap: 6px; }
 @media (max-width: 760px) { .steps, .promise { grid-template-columns: 1fr; } }
+
+/* Social links */
+footer .social { display: flex; gap: 10px; margin-top: 8px; }
+footer .social a { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--hero-line); display: grid; place-items: center; color: var(--hero-ink); }
+footer .social a:hover, footer .social a:focus-visible { border-color: var(--accent); color: var(--accent); }
+footer .social svg { width: 17px; height: 17px; fill: currentColor; }
