@@ -10,7 +10,8 @@ gtag('js',new Date());gtag('config','G-Q2QLKQXFWH');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
 if(/^\/book/.test(h))gtag('event','book_click',{link_url:h,page_path:location.pathname});
 else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathname});
-else if(/share\.google|g\.page|google\.com\/maps/.test(h))gtag('event','google_profile_click',{link_url:h,page_path:location.pathname});});
+else if(/share\.google|g\.page|google\.com\/maps/.test(h))gtag('event','google_profile_click',{link_url:h,page_path:location.pathname});
+else if(/facebook\.com|instagram\.com|tiktok\.com|youtube\.com|yelp\.com|nextdoor\.com/.test(h))gtag('event','social_click',{link_url:h,page_path:location.pathname});});
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Terms &amp; Conditions | KR Mobile Car Detailing</title>
@@ -165,6 +166,7 @@ else if(/share\.google|g\.page|google\.com\/maps/.test(h))gtag('event','google_p
         <span>100% mobile · Arlington, VA</span>
         <span><a href="mailto:info@krmobilecardetailing.com">info@krmobilecardetailing.com</a></span>
         <span><a href="https://share.google/suwhpWa3npaRWp2sd" target="_blank" rel="noopener">4.9 ★ on Google · Read reviews</a></span>
+        <span class="social">Follow us: <a href="https://www.facebook.com/krmobilecardetailing" target="_blank" rel="noopener">Facebook</a></span>
       </div>
     </div>
     <nav aria-label="Footer">
