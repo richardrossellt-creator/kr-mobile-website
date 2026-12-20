@@ -90,6 +90,7 @@ section.band { padding-block: clamp(56px, 8vw, 96px); }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .hero-facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 34px; padding: 0; list-style: none; font: 500 .8rem/1.4 var(--f-mono); color: var(--hero-muted); letter-spacing: .04em; }
 .hero-facts li::before { content: "■ "; color: var(--accent); }
+.hero-facts a, .eyebrow a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } }
 
 /* ZIP checker */

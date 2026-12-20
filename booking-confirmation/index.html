@@ -9,7 +9,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 gtag('js',new Date());gtag('config','G-Q2QLKQXFWH');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
 if(/^\/book/.test(h))gtag('event','book_click',{link_url:h,page_path:location.pathname});
-else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathname});});
+else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathname});
+else if(/share\.google|g\.page|google\.com\/maps/.test(h))gtag('event','google_profile_click',{link_url:h,page_path:location.pathname});});
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Appointment Confirmed | KR Mobile Car Detailing</title>
@@ -34,7 +35,7 @@ else if(/^mailto:/.test(h))gtag('event','email_click',{page_path:location.pathna
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=202612180440">
+<link rel="stylesheet" href="/assets/site.css?v=202612201800">
 <script>
 // If someone opens the home-screen app and it starts on this page, send them to the home page and don't count a booking
 if((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true){location.replace('/?source=app');}
@@ -182,6 +183,7 @@ else{gtag('event','booking_confirmed');}
         <a href="/#top"><b>KR Mobile Car Detailing</b></a>
         <span>100% mobile · Arlington, VA</span>
         <span><a href="mailto:info@krmobilecardetailing.com">info@krmobilecardetailing.com</a></span>
+        <span><a href="https://share.google/suwhpWa3npaRWp2sd" target="_blank" rel="noopener">4.9 ★ on Google · Read reviews</a></span>
       </div>
     </div>
     <nav aria-label="Footer">
