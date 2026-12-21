@@ -335,3 +335,11 @@ footer .social { display: flex; gap: 10px; margin-top: 8px; }
 footer .social a { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--hero-line); display: grid; place-items: center; color: var(--hero-ink); }
 footer .social a:hover, footer .social a:focus-visible { border-color: var(--accent); color: var(--accent); }
 footer .social svg { width: 17px; height: 17px; fill: currentColor; }
+
+/* Maintenance plan */
+.steps.steps-4 { grid-template-columns: repeat(4, 1fr); }
+.promise.rules { grid-template-columns: repeat(3, 1fr); gap: 22px 14px; }
+.packages.plans { grid-template-columns: repeat(2, minmax(0, 420px)); }
+.price-table .muted-cell { color: var(--muted); font-weight: 400; }
+@media (max-width: 960px) { .steps.steps-4 { grid-template-columns: 1fr 1fr; } .promise.rules { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .steps.steps-4, .promise.rules, .packages.plans { grid-template-columns: 1fr; } }
