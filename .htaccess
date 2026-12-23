@@ -38,6 +38,8 @@ RewriteRule ^(pricing|prices)/?$ /#pricing [L,R=301,NE]
 RewriteRule ^privacy/?$ /privacy-policy/ [L,R=301]
 RewriteRule ^(terms|terms-of-service)/?$ /terms-conditions/ [L,R=301]
 RewriteRule ^(gift-card-2|giftcards)/?$ /gift-cards/ [L,R=301]
+# Maintenance plan discontinued (Dec 2026)
+RewriteRule ^maintenance-plan/?$ /#packages [L,R=301,NE]
 RewriteRule ^(feed|blog|shop|cart|author|category)(/.*)?$ / [L,R=301]
 # Old WordPress sitemaps -> new sitemap
 RewriteRule ^(sitemap_index|wp-sitemap|page-sitemap|post-sitemap)\.xml$ /sitemap.xml [L,R=301]
