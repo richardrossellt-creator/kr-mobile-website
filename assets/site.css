@@ -343,3 +343,11 @@ footer .social svg { width: 17px; height: 17px; fill: currentColor; }
 .price-table .muted-cell { color: var(--muted); font-weight: 400; }
 @media (max-width: 960px) { .steps.steps-4 { grid-template-columns: 1fr 1fr; } .promise.rules { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) { .steps.steps-4, .promise.rules, .packages.plans { grid-template-columns: 1fr; } }
+
+/* Gift card: how to buy */
+.gc-steps { max-width: 760px; margin: 0 auto 28px; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: 16px; padding: 24px 28px; }
+.gc-steps h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin: 6px 0 12px; }
+.gc-steps ol { margin: 0; padding-left: 1.3em; display: grid; gap: 10px; }
+.gc-steps li { padding-left: 4px; }
+.gc-steps .note { margin-top: 14px; }
+@media (max-width: 760px) { .gc-steps { padding: 20px 18px; } }
